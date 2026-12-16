@@ -149,10 +149,10 @@ When S3 is not configured, keep `CLOUD_STORAGE_PROVIDER=local` or omit it. Each 
 
 **TEJASHWINI R**
 
-MCA Mini Project – 2026
+MCA Main Project – 2026
 
 ---
 
 ## 📜 License
 
-This project is developed for educational purposes as part of an MCA Mini Project.
+This project is developed for educational purposes as part of an MCA Main Project.
