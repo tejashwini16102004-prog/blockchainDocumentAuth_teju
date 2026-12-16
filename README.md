@@ -1,4 +1,4 @@
-# 🔐 Blockchain Document Authentication System
+# 🔐 Blockchain-Based Decentralized Document Authentication And Tamper-Proof Verification System
 
 ## 📖 Project Overview
 
